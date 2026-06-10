@@ -1,0 +1,14 @@
+# Data files 
+*.parquet
+*.csv
+data/*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
