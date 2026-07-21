@@ -69,6 +69,6 @@ jupyter notebook hidden_business_FULL_ensemble_final.ipynb
 
 * **Suleimenova Inkara** | *Team Leader*
 * **Bayetova Mariya** | *Data Analyst / Tech Specialist / Business Thinker*
-* **Nurmakhanova Aida** | *Presenter*
-* **Merey Qazbek** | *Presenter*
+* **Nurmakhanova Aida** | *Visual Presenter*
+* **Merey Qazbek** | *Visual Presenter*
 
